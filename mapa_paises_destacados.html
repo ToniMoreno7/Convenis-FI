@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8185c83638de5147e1a783dc3847c577 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8185c83638de5147e1a783dc3847c577" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8185c83638de5147e1a783dc3847c577 = L.map(
+                "map_8185c83638de5147e1a783dc3847c577",
+                {
+                    center: [54.0, 15.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ae6c7b15074f4d84dfcfce5341e9facc = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ae6c7b15074f4d84dfcfce5341e9facc.addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var marker_30534b1f6822603f8ce5bc7de28070a7 = L.marker(
+                [41.8719, 12.5674],
+                {
+}
+            ).addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var icon_c14eaee086c12db57ec7a7f0e9c1f43f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bc7cdba947584daa3109d75084321af6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_faf273d002ad67358f244fa370a9a99c = $(`<div id="html_faf273d002ad67358f244fa370a9a99c" style="width: 100.0%; height: 100.0%;"><b>Itàlia</b><br>UNIVERSITA' DEGLI STUDI DI PAVIA<br>UNIVERSITA' DEGLI STUDI DI PALERMO<br>UNIVERSITA DEGLI STUDI DI SASSARI<br>University of Bologna</div>`)[0];
+                popup_bc7cdba947584daa3109d75084321af6.setContent(html_faf273d002ad67358f244fa370a9a99c);
+            
+        
+
+        marker_30534b1f6822603f8ce5bc7de28070a7.bindPopup(popup_bc7cdba947584daa3109d75084321af6)
+        ;
+
+        
+    
+    
+            marker_30534b1f6822603f8ce5bc7de28070a7.bindTooltip(
+                `<div>
+                     Itàlia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_30534b1f6822603f8ce5bc7de28070a7.setIcon(icon_c14eaee086c12db57ec7a7f0e9c1f43f);
+            
+    
+            var marker_453c076a8efac1053ff0627a7425fb93 = L.marker(
+                [39.3999, -8.2245],
+                {
+}
+            ).addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var icon_0bcbb7155e554d07c7632f870cb3a551 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_02c4bcbd234b3e95d4c725a80307fb30 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_355c10df2201b3acb63b8075ef74d179 = $(`<div id="html_355c10df2201b3acb63b8075ef74d179" style="width: 100.0%; height: 100.0%;"><b>Portugal</b><br>ESCOLA SUPERIOR DE ENFERMAGEM DE CALOUSTE GULBENKIAN DE BRAGA<br>INSTITUTO POLITÉCNICO DE CASTELO BRANCO<br>ESCOLA SUPERIOR DE ENFERMAGEM DO PORTO<br>Escola Superior de Enfermagem de Coimbra<br>ESCOLA SUPERIOR DE ENFERMAGEM DE LISBOA</div>`)[0];
+                popup_02c4bcbd234b3e95d4c725a80307fb30.setContent(html_355c10df2201b3acb63b8075ef74d179);
+            
+        
+
+        marker_453c076a8efac1053ff0627a7425fb93.bindPopup(popup_02c4bcbd234b3e95d4c725a80307fb30)
+        ;
+
+        
+    
+    
+            marker_453c076a8efac1053ff0627a7425fb93.bindTooltip(
+                `<div>
+                     Portugal
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_453c076a8efac1053ff0627a7425fb93.setIcon(icon_0bcbb7155e554d07c7632f870cb3a551);
+            
+    
+            var marker_7e6631cae41135f25a3c8aa49ebb796d = L.marker(
+                [56.2639, 9.5018],
+                {
+}
+            ).addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var icon_e3c3090ea7d25685b20d044c38c8b058 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_65eb19704842039dfca691b27aad32da = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_56a7871b376152ae34c9489f37052bdb = $(`<div id="html_56a7871b376152ae34c9489f37052bdb" style="width: 100.0%; height: 100.0%;"><b>Dinamarca</b><br>VIA UNIVERSITY COLLEGE</div>`)[0];
+                popup_65eb19704842039dfca691b27aad32da.setContent(html_56a7871b376152ae34c9489f37052bdb);
+            
+        
+
+        marker_7e6631cae41135f25a3c8aa49ebb796d.bindPopup(popup_65eb19704842039dfca691b27aad32da)
+        ;
+
+        
+    
+    
+            marker_7e6631cae41135f25a3c8aa49ebb796d.bindTooltip(
+                `<div>
+                     Dinamarca
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7e6631cae41135f25a3c8aa49ebb796d.setIcon(icon_e3c3090ea7d25685b20d044c38c8b058);
+            
+    
+            var marker_f1d0b29cfa5e10a1456855ad9466d803 = L.marker(
+                [60.472, 8.4689],
+                {
+}
+            ).addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var icon_4f8f774009da7447ac8ab4bbb39e36a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b6c56e254d8cfb953f9d3df0d70dd96 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c4dd29e044af415f6f0fe8e05355e288 = $(`<div id="html_c4dd29e044af415f6f0fe8e05355e288" style="width: 100.0%; height: 100.0%;"><b>Noruega</b><br>HOGSKULEN PA VESTLANDET; Bergen</div>`)[0];
+                popup_2b6c56e254d8cfb953f9d3df0d70dd96.setContent(html_c4dd29e044af415f6f0fe8e05355e288);
+            
+        
+
+        marker_f1d0b29cfa5e10a1456855ad9466d803.bindPopup(popup_2b6c56e254d8cfb953f9d3df0d70dd96)
+        ;
+
+        
+    
+    
+            marker_f1d0b29cfa5e10a1456855ad9466d803.bindTooltip(
+                `<div>
+                     Noruega
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f1d0b29cfa5e10a1456855ad9466d803.setIcon(icon_4f8f774009da7447ac8ab4bbb39e36a9);
+            
+    
+            var marker_19491d5a63df92bc7bb514ea15381eac = L.marker(
+                [46.1512, 14.9955],
+                {
+}
+            ).addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var icon_e4a027cd8ae8d269fba6cff74535f7c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3a960363e4082909ec7ef01b58c78c1c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cce448b12cfa033f48d6cb7a034cd703 = $(`<div id="html_cce448b12cfa033f48d6cb7a034cd703" style="width: 100.0%; height: 100.0%;"><b>Eslovènia</b><br>University of Ljubljana</div>`)[0];
+                popup_3a960363e4082909ec7ef01b58c78c1c.setContent(html_cce448b12cfa033f48d6cb7a034cd703);
+            
+        
+
+        marker_19491d5a63df92bc7bb514ea15381eac.bindPopup(popup_3a960363e4082909ec7ef01b58c78c1c)
+        ;
+
+        
+    
+    
+            marker_19491d5a63df92bc7bb514ea15381eac.bindTooltip(
+                `<div>
+                     Eslovènia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_19491d5a63df92bc7bb514ea15381eac.setIcon(icon_e4a027cd8ae8d269fba6cff74535f7c8);
+            
+    
+            var marker_3418fb0298f7c5f56dcc74c7a150001e = L.marker(
+                [39.9334, 32.8597],
+                {
+}
+            ).addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var icon_c619d636098042fd09c0fdb154e91475 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe0371e5895c75abb014476f47baf9d6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1bc2177508b5c33d2d08c899cdb5eeaf = $(`<div id="html_1bc2177508b5c33d2d08c899cdb5eeaf" style="width: 100.0%; height: 100.0%;"><b>Turquia</b><br>Sağlık Bilimleri Üniversitesi, Istanbul</div>`)[0];
+                popup_fe0371e5895c75abb014476f47baf9d6.setContent(html_1bc2177508b5c33d2d08c899cdb5eeaf);
+            
+        
+
+        marker_3418fb0298f7c5f56dcc74c7a150001e.bindPopup(popup_fe0371e5895c75abb014476f47baf9d6)
+        ;
+
+        
+    
+    
+            marker_3418fb0298f7c5f56dcc74c7a150001e.bindTooltip(
+                `<div>
+                     Turquia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3418fb0298f7c5f56dcc74c7a150001e.setIcon(icon_c619d636098042fd09c0fdb154e91475);
+            
+    
+            var marker_956677277bbfaac07921e0750706027b = L.marker(
+                [60.1282, 18.6435],
+                {
+}
+            ).addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var icon_7c89d391b514e119517d5d9b7c9d3d56 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2545c4fb9dd7807c059ec345534a2d8d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c923f44902dd96bd7ce25ca234397024 = $(`<div id="html_c923f44902dd96bd7ce25ca234397024" style="width: 100.0%; height: 100.0%;"><b>Suècia</b><br>LULEA TEKNISKA UNIVERSITET</div>`)[0];
+                popup_2545c4fb9dd7807c059ec345534a2d8d.setContent(html_c923f44902dd96bd7ce25ca234397024);
+            
+        
+
+        marker_956677277bbfaac07921e0750706027b.bindPopup(popup_2545c4fb9dd7807c059ec345534a2d8d)
+        ;
+
+        
+    
+    
+            marker_956677277bbfaac07921e0750706027b.bindTooltip(
+                `<div>
+                     Suècia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_956677277bbfaac07921e0750706027b.setIcon(icon_7c89d391b514e119517d5d9b7c9d3d56);
+            
+    
+            var marker_d0eafbf93a97fec2e3984ec70122d52d = L.marker(
+                [47.5162, 14.5501],
+                {
+}
+            ).addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var icon_537183776271e3086d1ff51aa632c480 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cfd94080cac3635d67c62a82c7fdbae9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0254ad7c29ceb126d4ee30a28508030c = $(`<div id="html_0254ad7c29ceb126d4ee30a28508030c" style="width: 100.0%; height: 100.0%;"><b>Àustria</b><br>Health University of Applied Sciences Tyrol (Innsbruck)</div>`)[0];
+                popup_cfd94080cac3635d67c62a82c7fdbae9.setContent(html_0254ad7c29ceb126d4ee30a28508030c);
+            
+        
+
+        marker_d0eafbf93a97fec2e3984ec70122d52d.bindPopup(popup_cfd94080cac3635d67c62a82c7fdbae9)
+        ;
+
+        
+    
+    
+            marker_d0eafbf93a97fec2e3984ec70122d52d.bindTooltip(
+                `<div>
+                     Àustria
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d0eafbf93a97fec2e3984ec70122d52d.setIcon(icon_537183776271e3086d1ff51aa632c480);
+            
+    
+            var marker_449f22069a2c61b3943e80c428b4dc97 = L.marker(
+                [39.0742, 21.8243],
+                {
+}
+            ).addTo(map_8185c83638de5147e1a783dc3847c577);
+        
+    
+            var icon_c44143054407e858714797fff0da5616 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30ca7093d1570e4ef6e4a19fe892fb80 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_51eade4c0ea894f8a444a827018b4bc4 = $(`<div id="html_51eade4c0ea894f8a444a827018b4bc4" style="width: 100.0%; height: 100.0%;"><b>Grècia</b><br>University of West Attica (Atenes)</div>`)[0];
+                popup_30ca7093d1570e4ef6e4a19fe892fb80.setContent(html_51eade4c0ea894f8a444a827018b4bc4);
+            
+        
+
+        marker_449f22069a2c61b3943e80c428b4dc97.bindPopup(popup_30ca7093d1570e4ef6e4a19fe892fb80)
+        ;
+
+        
+    
+    
+            marker_449f22069a2c61b3943e80c428b4dc97.bindTooltip(
+                `<div>
+                     Grècia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_449f22069a2c61b3943e80c428b4dc97.setIcon(icon_c44143054407e858714797fff0da5616);
+            
+</script>
+</html>
